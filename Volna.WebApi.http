@@ -1,0 +1,6 @@
+@Volna.WebApi_HostAddress = http://localhost:5141
+
+GET {{Volna.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
